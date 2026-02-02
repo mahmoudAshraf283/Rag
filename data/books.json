@@ -1,0 +1,492 @@
+[
+  {
+    "name": "The Great Gatsby",
+    "category": "Fiction",
+    "description": "F. Scott Fitzgerald's novel exploring wealth, love, and the American Dream in 1920s New York."
+  },
+  {
+    "name": "1984",
+    "category": "Dystopian",
+    "description": "George Orwell's chilling depiction of a totalitarian society with pervasive surveillance."
+  },
+  {
+    "name": "To Kill a Mockingbird",
+    "category": "Fiction",
+    "description": "Harper Lee's Pulitzer Prize-winning novel about racial injustice and moral growth in the American South."
+  },
+  {
+    "name": "Pride and Prejudice",
+    "category": "Romance",
+    "description": "Jane Austen's witty exploration of love, marriage, and social class in 19th-century England."
+  },
+  {
+    "name": "The Catcher in the Rye",
+    "category": "Fiction",
+    "description": "J.D. Salinger's coming-of-age story following Holden Caulfield's journey in New York City."
+  },
+  {
+    "name": "Brave New World",
+    "category": "Dystopian",
+    "description": "Aldous Huxley's vision of a futuristic society driven by technology and conformity."
+  },
+  {
+    "name": "The Hobbit",
+    "category": "Fantasy",
+    "description": "J.R.R. Tolkien's tale of Bilbo Baggins' adventure with dwarves and a dragon."
+  },
+  {
+    "name": "Fahrenheit 451",
+    "category": "Dystopian",
+    "description": "Ray Bradbury's novel about a future where books are banned and burned."
+  },
+  {
+    "name": "Jane Eyre",
+    "category": "Romance",
+    "description": "Charlotte Brontë's classic about an orphaned governess and her complex love story."
+  },
+  {
+    "name": "The Lord of the Rings",
+    "category": "Fantasy",
+    "description": "J.R.R. Tolkien's epic trilogy about the quest to destroy a powerful ring."
+  },
+  {
+    "name": "Moby-Dick",
+    "category": "Fiction",
+    "description": "Herman Melville's tale of Captain Ahab's obsessive pursuit of a white whale."
+  },
+  {
+    "name": "Animal Farm",
+    "category": "Dystopian",
+    "description": "George Orwell's allegorical novella critiquing totalitarianism through a farmyard rebellion."
+  },
+  {
+    "name": "Wuthering Heights",
+    "category": "Romance",
+    "description": "Emily Brontë's dark tale of love and revenge on the Yorkshire moors."
+  },
+  {
+    "name": "The Odyssey",
+    "category": "Classic",
+    "description": "Homer's ancient Greek epic of Odysseus' journey home after the Trojan War."
+  },
+  {
+    "name": "Catch-22",
+    "category": "Fiction",
+    "description": "Joseph Heller's satirical novel about the absurdities of war and bureaucracy."
+  },
+  {
+    "name": "The Grapes of Wrath",
+    "category": "Fiction",
+    "description": "John Steinbeck's depiction of a family's struggle during the Great Depression."
+  },
+  {
+    "name": "Dune",
+    "category": "Science Fiction",
+    "description": "Frank Herbert's epic about politics, religion, and ecology on a desert planet."
+  },
+  {
+    "name": "The Picture of Dorian Gray",
+    "category": "Fiction",
+    "description": "Oscar Wilde's novel about vanity and moral decay in Victorian England."
+  },
+  {
+    "name": "Sapiens: A Brief History of Humankind",
+    "category": "Non-Fiction",
+    "description": "Yuval Noah Harari's exploration of human history from the Stone Age to the modern era."
+  },
+  {
+    "name": "The Alchemist",
+    "category": "Fiction",
+    "description": "Paulo Coelho's philosophical tale of a young man's quest for his personal legend."
+  },
+  {
+    "name": "The Handmaid's Tale",
+    "category": "Dystopian",
+    "description": "Margaret Atwood's story of a totalitarian regime where women are subjugated."
+  },
+  {
+    "name": "Crime and Punishment",
+    "category": "Fiction",
+    "description": "Fyodor Dostoevsky's psychological novel about guilt and redemption."
+  },
+  {
+    "name": "The Brothers Karamazov",
+    "category": "Fiction",
+    "description": "Fyodor Dostoevsky's exploration of faith, morality, and family dynamics."
+  },
+  {
+    "name": "The Stranger",
+    "category": "Fiction",
+    "description": "Albert Camus' existential novel about an alienated man facing life's absurdity."
+  },
+  {
+    "name": "Frankenstein",
+    "category": "Gothic",
+    "description": "Mary Shelley's tale of a scientist creating a tragic creature."
+  },
+  {
+    "name": "The Road",
+    "category": "Post-Apocalyptic",
+    "description": "Cormac McCarthy's bleak story of a father and son surviving in a ruined world."
+  },
+  {
+    "name": "The Bell Jar",
+    "category": "Fiction",
+    "description": "Sylvia Plath's semi-autobiographical novel about mental illness and identity."
+  },
+  {
+    "name": "Beloved",
+    "category": "Fiction",
+    "description": "Toni Morrison's haunting novel about slavery and its lasting impact."
+  },
+  {
+    "name": "A Game of Thrones",
+    "category": "Fantasy",
+    "description": "George R.R. Martin's epic fantasy novel of political intrigue and war."
+  },
+  {
+    "name": "The Name of the Wind",
+    "category": "Fantasy",
+    "description": "Patrick Rothfuss' tale of a gifted young man's journey to becoming a legend."
+  },
+  {
+    "name": "Ender's Game",
+    "category": "Science Fiction",
+    "description": "Orson Scott Card's novel about a young boy training to fight an alien threat."
+  },
+  {
+    "name": "The Hitchhiker's Guide to the Galaxy",
+    "category": "Science Fiction",
+    "description": "Douglas Adams' humorous space adventure following Arthur Dent."
+  },
+  {
+    "name": "Charlotte's Web",
+    "category": "Young Adult",
+    "description": "E.B. White's heartwarming story of friendship between a pig and a spider."
+  },
+  {
+    "name": "The Diary of a Young Girl",
+    "category": "Biography",
+    "description": "Anne Frank's poignant account of hiding during the Holocaust."
+  },
+  {
+    "name": "A Brief History of Time",
+    "category": "Science",
+    "description": "Stephen Hawking's accessible exploration of cosmology and the universe."
+  },
+  {
+    "name": "The Da Vinci Code",
+    "category": "Mystery",
+    "description": "Dan Brown's thriller involving ancient conspiracies and cryptic puzzles."
+  },
+  {
+    "name": "Gone Girl",
+    "category": "Mystery",
+    "description": "Gillian Flynn's psychological thriller about a missing wife and a twisted marriage."
+  },
+  {
+    "name": "The Girl with the Dragon Tattoo",
+    "category": "Mystery",
+    "description": "Stieg Larsson's gripping tale of a hacker and a journalist solving a disappearance."
+  },
+  {
+    "name": "Harry Potter and the Sorcerer's Stone",
+    "category": "Fantasy",
+    "description": "J.K. Rowling's first book in the magical series about a young wizard."
+  },
+  {
+    "name": "The Hunger Games",
+    "category": "Young Adult",
+    "description": "Suzanne Collins' dystopian novel about a televised fight for survival."
+  },
+  {
+    "name": "The Fault in Our Stars",
+    "category": "Young Adult",
+    "description": "John Green's emotional story of two teens with cancer finding love."
+  },
+  {
+    "name": "Educated",
+    "category": "Biography",
+    "description": "Tara Westover's memoir of her journey from a survivalist family to academia."
+  },
+  {
+    "name": "Becoming",
+    "category": "Biography",
+    "description": "Michelle Obama's memoir about her life and time as First Lady."
+  },
+  {
+    "name": "The Immortal Life of Henrietta Lacks",
+    "category": "Non-Fiction",
+    "description": "Rebecca Skloot's account of the woman whose cells revolutionized medical research."
+  },
+  {
+    "name": "The Shining",
+    "category": "Horror",
+    "description": "Stephen King's terrifying novel about a haunted hotel and a writer's descent into madness."
+  },
+  {
+    "name": "It",
+    "category": "Horror",
+    "description": "Stephen King's chilling story of a group of friends battling a shape-shifting entity."
+  },
+  {
+    "name": "The Martian",
+    "category": "Science Fiction",
+    "description": "Andy Weir's tale of an astronaut stranded on Mars, using science to survive."
+  },
+  {
+    "name": "Ready Player One",
+    "category": "Science Fiction",
+    "description": "Ernest Cline's adventure in a dystopian future centered around a virtual reality game."
+  },
+  {
+    "name": "The Giver",
+    "category": "Young Adult",
+    "description": "Lois Lowry's dystopian novel about a controlled society and a boy who discovers its secrets."
+  },
+  {
+    "name": "Lord of the Flies",
+    "category": "Fiction",
+    "description": "William Golding's novel about boys stranded on an island descending into savagery."
+  },
+  {
+    "name": "Slaughterhouse-Five",
+    "category": "Fiction",
+    "description": "Kurt Vonnegut's anti-war novel blending science fiction and autobiography."
+  },
+  {
+    "name": "The Color Purple",
+    "category": "Fiction",
+    "description": "Alice Walker's powerful story of a Black woman's struggle in rural Georgia."
+  },
+  {
+    "name": "Their Eyes Were Watching God",
+    "category": "Fiction",
+    "description": "Zora Neale Hurston's novel about a woman's journey to self-discovery."
+  },
+  {
+    "name": "The Sun Also Rises",
+    "category": "Fiction",
+    "description": "Ernest Hemingway's novel about expatriates in post-WWI Europe."
+  },
+  {
+    "name": "A Farewell to Arms",
+    "category": "Fiction",
+    "description": "Ernest Hemingway's tragic love story set during World War I."
+  },
+  {
+    "name": "The Old Man and the Sea",
+    "category": "Fiction",
+    "description": "Ernest Hemingway's tale of an aging fisherman's battle with a giant fish."
+  },
+  {
+    "name": "One Hundred Years of Solitude",
+    "category": "Magical Realism",
+    "description": "Gabriel García Márquez's multi-generational saga of the Buendía family."
+  },
+  {
+    "name": "Love in the Time of Cholera",
+    "category": "Romance",
+    "description": "Gabriel García Márquez's story of enduring love over decades."
+  },
+  {
+    "name": "The Joy Luck Club",
+    "category": "Fiction",
+    "description": "Amy Tan's novel about Chinese-American mothers and daughters."
+  },
+  {
+    "name": "The Brief Wondrous Life of Oscar Wao",
+    "category": "Fiction",
+    "description": "Junot Díaz's story of a nerdy Dominican-American and his family's curse."
+  },
+  {
+    "name": "Invisible Man",
+    "category": "Fiction",
+    "description": "Ralph Ellison's novel about race and identity in mid-20th-century America."
+  },
+  {
+    "name": "The Things They Carried",
+    "category": "Fiction",
+    "description": "Tim O'Brien's collection of linked stories about the Vietnam War."
+  },
+  {
+    "name": "The Kite Runner",
+    "category": "Fiction",
+    "description": "Khaled Hosseini's tale of friendship and redemption in Afghanistan."
+  },
+  {
+    "name": "A Thousand Splendid Suns",
+    "category": "Fiction",
+    "description": "Khaled Hosseini's story of two women enduring hardship in Afghanistan."
+  },
+  {
+    "name": "The Secret History",
+    "category": "Mystery",
+    "description": "Donna Tartt's novel about a group of students entangled in a murder."
+  },
+  {
+    "name": "The Goldfinch",
+    "category": "Fiction",
+    "description": "Donna Tartt's Pulitzer Prize-winning novel about art, loss, and survival."
+  },
+  {
+    "name": "The Book Thief",
+    "category": "Historical Fiction",
+    "description": "Markus Zusak's novel narrated by Death, set in Nazi Germany."
+  },
+  {
+    "name": "All the Light We Cannot See",
+    "category": "Historical Fiction",
+    "description": "Anthony Doerr's WWII story of a blind French girl and a German soldier."
+  },
+  {
+    "name": "The Nightingale",
+    "category": "Historical Fiction",
+    "description": "Kristin Hannah's novel about two sisters in Nazi-occupied France."
+  },
+  {
+    "name": "The Help",
+    "category": "Historical Fiction",
+    "description": "Kathryn Stockett's story of African-American maids in 1960s Mississippi."
+  },
+  {
+    "name": "The Pillars of the Earth",
+    "category": "Historical Fiction",
+    "description": "Ken Follett's epic about the construction of a cathedral in medieval England."
+  },
+  {
+    "name": "The Shadow of the Wind",
+    "category": "Mystery",
+    "description": "Carlos Ruiz Zafón's gothic tale of a young man uncovering a book's secrets."
+  },
+  {
+    "name": "The Night Circus",
+    "category": "Fantasy",
+    "description": "Erin Morgenstern's magical story of a mysterious circus and a duel."
+  },
+  {
+    "name": "American Gods",
+    "category": "Fantasy",
+    "description": "Neil Gaiman's novel blending mythology and modern America."
+  },
+  {
+    "name": "Good Omens",
+    "category": "Fantasy",
+    "description": "Neil Gaiman and Terry Pratchett's humorous take on the apocalypse."
+  },
+  {
+    "name": "The Princess Bride",
+    "category": "Fantasy",
+    "description": "William Goldman's swashbuckling tale of love and adventure."
+  },
+  {
+    "name": "The Perks of Being a Wallflower",
+    "category": "Young Adult",
+    "description": "Stephen Chbosky's coming-of-age story of a shy teen's high school life."
+  },
+  {
+    "name": "Divergent",
+    "category": "Young Adult",
+    "description": "Veronica Roth's dystopian novel about a society divided by factions."
+  },
+  {
+    "name": "The Maze Runner",
+    "category": "Young Adult",
+    "description": "James Dashner's dystopian tale of teens trapped in a deadly maze."
+  },
+  {
+    "name": "Foundation",
+    "category": "Science Fiction",
+    "description": "Isaac Asimov's saga about a mathematician predicting the fall of a galactic empire."
+  },
+  {
+    "name": "I, Robot",
+    "category": "Science Fiction",
+    "description": "Isaac Asimov's collection of stories exploring robotics and ethics."
+  },
+  {
+    "name": "Neuromancer",
+    "category": "Science Fiction",
+    "description": "William Gibson's cyberpunk novel about hacking and artificial intelligence."
+  },
+  {
+    "name": "Snow Crash",
+    "category": "Science Fiction",
+    "description": "Neal Stephenson's fast-paced cyberpunk story blending virtual reality and linguistics."
+  },
+  {
+    "name": "The Left Hand of Darkness",
+    "category": "Science Fiction",
+    "description": "Ursula K. Le Guin's exploration of gender and politics on an alien planet."
+  },
+  {
+    "name": "A Wizard of Earthsea",
+    "category": "Fantasy",
+    "description": "Ursula K. Le Guin's tale of a young wizard's journey to mastery."
+  },
+  {
+    "name": "Outliers",
+    "category": "Non-Fiction",
+    "description": "Malcolm Gladwell's exploration of the factors behind extraordinary success."
+  },
+  {
+    "name": "Blink",
+    "category": "Non-Fiction",
+    "description": "Malcolm Gladwell's study of rapid decision-making and intuition."
+  },
+  {
+    "name": "The Tipping Point",
+    "category": "Non-Fiction",
+    "description": "Malcolm Gladwell's analysis of how ideas and trends spread."
+  },
+  {
+    "name": "Man's Search for Meaning",
+    "category": "Non-Fiction",
+    "description": "Viktor E. Frankl's memoir and psychological exploration of finding purpose in suffering."
+  },
+  {
+    "name": "The Selfish Gene",
+    "category": "Science",
+    "description": "Richard Dawkins' influential book on evolution and gene-centered biology."
+  },
+  {
+    "name": "Cosmos",
+    "category": "Science",
+    "description": "Carl Sagan's journey through the universe and humanity's place in it."
+  },
+  {
+    "name": "Guns, Germs, and Steel",
+    "category": "History",
+    "description": "Jared Diamond's examination of why civilizations rise and fall."
+  },
+  {
+    "name": "A People's History of the United States",
+    "category": "History",
+    "description": "Howard Zinn's account of American history from marginalized perspectives."
+  },
+  {
+    "name": "The Sixth Extinction",
+    "category": "Science",
+    "description": "Elizabeth Kolbert's exploration of human-driven mass extinction."
+  },
+  {
+    "name": "The Code Book",
+    "category": "Non-Fiction",
+    "description": "Simon Singh's history of cryptography and its impact on society."
+  },
+  {
+    "name": "Thinking, Fast and Slow",
+    "category": "Non-Fiction",
+    "description": "Daniel Kahneman's exploration of human decision-making and cognitive biases."
+  },
+  {
+    "name": "The Power of Habit",
+    "category": "Non-Fiction",
+    "description": "Charles Duhigg's study of how habits shape our lives and behavior."
+  },
+  {
+    "name": "Quiet: The Power of Introverts",
+    "category": "Non-Fiction",
+    "description": "Susan Cain's exploration of introversion and its strengths in a loud world."
+  }
+]

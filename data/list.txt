@@ -1,0 +1,98 @@
+The Great Gatsby (Fiction): F. Scott Fitzgerald's novel exploring wealth, love, and the American Dream in 1920s New York.
+1984 (Dystopian): George Orwell's chilling depiction of a totalitarian society with pervasive surveillance.
+To Kill a Mockingbird (Fiction): Harper Lee's Pulitzer Prize-winning novel about racial injustice and moral growth in the American South.
+Pride and Prejudice (Romance): Jane Austen's witty exploration of love, marriage, and social class in 19th-century England.
+The Catcher in the Rye (Fiction): J.D. Salinger's coming-of-age story following Holden Caulfield's journey in New York City.
+Brave New World (Dystopian): Aldous Huxley's vision of a futuristic society driven by technology and conformity.
+The Hobbit (Fantasy): J.R.R. Tolkien's tale of Bilbo Baggins' adventure with dwarves and a dragon.
+Fahrenheit 451 (Dystopian): Ray Bradbury's novel about a future where books are banned and burned.
+Jane Eyre (Romance): Charlotte Brontë's classic about an orphaned governess and her complex love story.
+The Lord of the Rings (Fantasy): J.R.R. Tolkien's epic trilogy about the quest to destroy a powerful ring.
+Moby-Dick (Fiction): Herman Melville's tale of Captain Ahab's obsessive pursuit of a white whale.
+Animal Farm (Dystopian): George Orwell's allegorical novella critiquing totalitarianism through a farmyard rebellion.
+Wuthering Heights (Romance): Emily Brontë's dark tale of love and revenge on the Yorkshire moors.
+The Odyssey (Classic): Homer's ancient Greek epic of Odysseus' journey home after the Trojan War.
+Catch-22 (Fiction): Joseph Heller's satirical novel about the absurdities of war and bureaucracy.
+The Grapes of Wrath (Fiction): John Steinbeck's depiction of a family's struggle during the Great Depression.
+Dune (Science Fiction): Frank Herbert's epic about politics, religion, and ecology on a desert planet.
+The Picture of Dorian Gray (Fiction): Oscar Wilde's novel about vanity and moral decay in Victorian England.
+Sapiens: A Brief History of Humankind (Non-Fiction): Yuval Noah Harari's exploration of human history from the Stone Age to the modern era.
+The Alchemist (Fiction): Paulo Coelho's philosophical tale of a young man's quest for his personal legend.
+The Handmaid's Tale (Dystopian): Margaret Atwood's story of a totalitarian regime where women are subjugated.
+Crime and Punishment (Fiction): Fyodor Dostoevsky's psychological novel about guilt and redemption.
+The Brothers Karamazov (Fiction): Fyodor Dostoevsky's exploration of faith, morality, and family dynamics.
+The Stranger (Fiction): Albert Camus' existential novel about an alienated man facing life's absurdity.
+Frankenstein (Gothic): Mary Shelley's tale of a scientist creating a tragic creature.
+The Road (Post-Apocalyptic): Cormac McCarthy's bleak story of a father and son surviving in a ruined world.
+The Bell Jar (Fiction): Sylvia Plath's semi-autobiographical novel about mental illness and identity.
+Beloved (Fiction): Toni Morrison's haunting novel about slavery and its lasting impact.
+A Game of Thrones (Fantasy): George R.R. Martin's epic fantasy novel of political intrigue and war.
+The Name of the Wind (Fantasy): Patrick Rothfuss' tale of a gifted young man's journey to becoming a legend.
+Ender's Game (Science Fiction): Orson Scott Card's novel about a young boy training to fight an alien threat.
+The Hitchhiker's Guide to the Galaxy (Science Fiction): Douglas Adams' humorous space adventure following Arthur Dent.
+Charlotte's Web (Young Adult): E.B. White's heartwarming story of friendship between a pig and a spider.
+The Diary of a Young Girl (Biography): Anne Frank's poignant account of hiding during the Holocaust.
+A Brief History of Time (Science): Stephen Hawking's accessible exploration of cosmology and the universe.
+The Da Vinci Code (Mystery): Dan Brown's thriller involving ancient conspiracies and cryptic puzzles.
+Gone Girl (Mystery): Gillian Flynn's psychological thriller about a missing wife and a twisted marriage.
+The Girl with the Dragon Tattoo (Mystery): Stieg Larsson's gripping tale of a hacker and a journalist solving a disappearance.
+Harry Potter and the Sorcerer's Stone (Fantasy): J.K. Rowling's first book in the magical series about a young wizard.
+The Hunger Games (Young Adult): Suzanne Collins' dystopian novel about a televised fight for survival.
+The Fault in Our Stars (Young Adult): John Green's emotional story of two teens with cancer finding love.
+Educated (Biography): Tara Westover's memoir of her journey from a survivalist family to academia.
+Becoming (Biography): Michelle Obama's memoir about her life and time as First Lady.
+The Immortal Life of Henrietta Lacks (Non-Fiction): Rebecca Skloot's account of the woman whose cells revolutionized medical research.
+The Shining (Horror): Stephen King's terrifying novel about a haunted hotel and a writer's descent into madness.
+It (Horror): Stephen King's chilling story of a group of friends battling a shape-shifting entity.
+The Martian (Science Fiction): Andy Weir's tale of an astronaut stranded on Mars, using science to survive.
+Ready Player One (Science Fiction): Ernest Cline's adventure in a dystopian future centered around a virtual reality game.
+The Giver (Young Adult): Lois Lowry's dystopian novel about a controlled society and a boy who discovers its secrets.
+Lord of the Flies (Fiction): William Golding's novel about boys stranded on an island descending into savagery.
+Slaughterhouse-Five (Fiction): Kurt Vonnegut's anti-war novel blending science fiction and autobiography.
+The Color Purple (Fiction): Alice Walker's powerful story of a Black woman's struggle in rural Georgia.
+Their Eyes Were Watching God (Fiction): Zora Neale Hurston's novel about a woman's journey to self-discovery.
+The Sun Also Rises (Fiction): Ernest Hemingway's novel about expatriates in post-WWI Europe.
+A Farewell to Arms (Fiction): Ernest Hemingway's tragic love story set during World War I.
+The Old Man and the Sea (Fiction): Ernest Hemingway's tale of an aging fisherman's battle with a giant fish.
+One Hundred Years of Solitude (Magical Realism): Gabriel García Márquez's multi-generational saga of the Buendía family.
+Love in the Time of Cholera (Romance): Gabriel García Márquez's story of enduring love over decades.
+The Joy Luck Club (Fiction): Amy Tan's novel about Chinese-American mothers and daughters.
+The Brief Wondrous Life of Oscar Wao (Fiction): Junot Díaz's story of a nerdy Dominican-American and his family's curse.
+Invisible Man (Fiction): Ralph Ellison's novel about race and identity in mid-20th-century America.
+The Things They Carried (Fiction): Tim O'Brien's collection of linked stories about the Vietnam War.
+The Kite Runner (Fiction): Khaled Hosseini's tale of friendship and redemption in Afghanistan.
+A Thousand Splendid Suns (Fiction): Khaled Hosseini's story of two women enduring hardship in Afghanistan.
+The Secret History (Mystery): Donna Tartt's novel about a group of students entangled in a murder.
+The Goldfinch (Fiction): Donna Tartt's Pulitzer Prize-winning novel about art, loss, and survival.
+The Book Thief (Historical Fiction): Markus Zusak's novel narrated by Death, set in Nazi Germany.
+All the Light We Cannot See (Historical Fiction): Anthony Doerr's WWII story of a blind French girl and a German soldier.
+The Nightingale (Historical Fiction): Kristin Hannah's novel about two sisters in Nazi-occupied France.
+The Help (Historical Fiction): Kathryn Stockett's story of African-American maids in 1960s Mississippi.
+The Pillars of the Earth (Historical Fiction): Ken Follett's epic about the construction of a cathedral in medieval England.
+The Shadow of the Wind (Mystery): Carlos Ruiz Zafón's gothic tale of a young man uncovering a book's secrets.
+The Night Circus (Fantasy): Erin Morgenstern's magical story of a mysterious circus and a duel.
+American Gods (Fantasy): Neil Gaiman's novel blending mythology and modern America.
+Good Omens (Fantasy): Neil Gaiman and Terry Pratchett's humorous take on the apocalypse.
+The Princess Bride (Fantasy): William Goldman's swashbuckling tale of love and adventure.
+The Perks of Being a Wallflower (Young Adult): Stephen Chbosky's coming-of-age story of a shy teen's high school life.
+Divergent (Young Adult): Veronica Roth's dystopian novel about a society divided by factions.
+The Maze Runner (Young Adult): James Dashner's dystopian tale of teens trapped in a deadly maze.
+Foundation (Science Fiction): Isaac Asimov's saga about a mathematician predicting the fall of a galactic empire.
+I, Robot (Science Fiction): Isaac Asimov's collection of stories exploring robotics and ethics.
+Neuromancer (Science Fiction): William Gibson's cyberpunk novel about hacking and artificial intelligence.
+Snow Crash (Science Fiction): Neal Stephenson's fast-paced cyberpunk story blending virtual reality and linguistics.
+The Left Hand of Darkness (Science Fiction): Ursula K. Le Guin's exploration of gender and politics on an alien planet.
+A Wizard of Earthsea (Fantasy): Ursula K. Le Guin's tale of a young wizard's journey to mastery.
+Outliers (Non-Fiction): Malcolm Gladwell's exploration of the factors behind extraordinary success.
+Blink (Non-Fiction): Malcolm Gladwell's study of rapid decision-making and intuition.
+The Tipping Point (Non-Fiction): Malcolm Gladwell's analysis of how ideas and trends spread.
+Man's Search for Meaning (Non-Fiction): Viktor E. Frankl's memoir and psychological exploration of finding purpose in suffering.
+The Selfish Gene (Science): Richard Dawkins' influential book on evolution and gene-centered biology.
+Cosmos (Science): Carl Sagan's journey through the universe and humanity's place in it.
+Guns, Germs, and Steel (History): Jared Diamond's examination of why civilizations rise and fall.
+A People's History of the United States (History): Howard Zinn's account of American history from marginalized perspectives.
+The Sixth Extinction (Science): Elizabeth Kolbert's exploration of human-driven mass extinction.
+The Code Book (Non-Fiction): Simon Singh's history of cryptography and its impact on society.
+Thinking, Fast and Slow (Non-Fiction): Daniel Kahneman's exploration of human decision-making and cognitive biases.
+The Power of Habit (Non-Fiction): Charles Duhigg's study of how habits shape our lives and behavior.
+Quiet: The Power of Introverts (Non-Fiction): Susan Cain's exploration of introversion and its strengths in a loud world.

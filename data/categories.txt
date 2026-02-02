@@ -1,0 +1,16 @@
+Biography: Personal stories and memoirs of notable individuals. Examples: The Diary of a Young Girl, Becoming, Educated.
+Classic: Timeless works from ancient to modern eras. Example: The Odyssey.
+Dystopian: Societies with oppressive control or bleak futures. Examples: 1984, Brave New World, The Handmaid's Tale.
+Fantasy: Magical worlds, mythical creatures, and epic quests. Examples: The Hobbit, The Lord of the Rings, Harry Potter and the Sorcerer's Stone.
+Fiction: General narrative stories, often realistic or literary. Examples: The Great Gatsby, To Kill a Mockingbird, The Catcher in the Rye.
+Gothic: Dark, atmospheric tales with supernatural or tragic elements. Example: Frankenstein.
+Historical Fiction: Stories set in historical periods with fictional characters. Examples: The Book Thief, All the Light We Cannot See.
+Horror: Terrifying tales with suspense and fear. Examples: The Shining, It.
+Magical Realism: Blends realistic settings with magical elements. Example: One Hundred Years of Solitude.
+Mystery: Crime, suspense, and investigative plots. Examples: The Da Vinci Code, Gone Girl, The Girl with the Dragon Tattoo.
+Non-Fiction: Factual accounts and informative works. Examples: Sapiens: A Brief History of Humankind, The Immortal Life of Henrietta Lacks.
+Post-Apocalyptic: Stories of survival after catastrophic events. Example: The Road.
+Romance: Love stories with emotional depth. Examples: Pride and Prejudice, Jane Eyre, Wuthering Heights.
+Science: Scientific concepts and discoveries explained for general readers. Examples: A Brief History of Time, The Selfish Gene, Cosmos.
+Science Fiction: Futuristic, technological, or space-based narratives. Examples: Dune, The Martian, Ender's Game.
+Young Adult: Stories aimed at teen readers, often with coming-of-age themes. Examples: The Hunger Games, The Fault in Our Stars, Charlotte's Web.

@@ -1,0 +1,9 @@
+The library system manages a collection of books, each with a title, category, and description. Users can:
+- List all books with "List all books"
+- View categories with "What categories exist?"
+- Find books by category with "Show me all <category> books"
+- Request summaries with "Summarize: <book title>"
+- Borrow books with "Borrow: <book title>"
+- Return books with "Return: <book title>"
+
+The system tracks borrowed books and sends email reminders for return deadlines. Categories include Biography, Classic, Dystopian, Fantasy, Fiction, Gothic, Historical Fiction, Horror, Magical Realism, Mystery, Non-Fiction, Post-Apocalyptic, Romance, Science, Science Fiction, and Young Adult.
